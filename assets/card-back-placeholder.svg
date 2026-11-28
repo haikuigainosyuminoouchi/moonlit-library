@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" fill="none">
+<defs>
+  <radialGradient id="leather"><stop stop-color="#30364b"/><stop offset="1" stop-color="#171b2b"/></radialGradient>
+  <radialGradient id="moon" cx=".35" cy=".28" r=".72"><stop stop-color="#f3e3bc"/><stop offset="1" stop-color="#a88a58"/></radialGradient>
+  <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 1h1m4 4h1M2 7h1" stroke="#d8bd87" opacity=".1" stroke-width=".55"/></pattern>
+  <g id="half" stroke="#bba47c">
+    <path d="M20 61V20h42m158 41V20h-42M30 91c28-15 28-50 61-56-4 18-25 21-29 5m148 51c-28-15-28-50-61-56 4 18 25 21 29 5" opacity=".7"/>
+    <path d="M32 73c10-3 19-12 19-22-11 1-17 9-19 22Zm176 0c-10-3-19-12-19-22 11 1 17 9 19 22Z" opacity=".65"/>
+    <path d="m120 43 5 15 15 5-15 5-5 15-5-15-15-5 15-5Z" opacity=".85"/>
+    <path d="M120 95c33 0 65 32 65 85m-65-85c-33 0-65 32-65 85" opacity=".5"/>
+    <path d="m51 126 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm138-13 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#bba47c" stroke="none"/>
+    <circle cx="77" cy="99" r="1.5" fill="#bba47c" stroke="none"/><circle cx="160" cy="87" r="1.5" fill="#bba47c" stroke="none"/>
+  </g>
+</defs>
+<rect width="240" height="360" rx="9" fill="url(#leather)"/>
+<rect width="240" height="360" rx="9" fill="url(#grain)"/>
+<rect x="7" y="7" width="226" height="346" rx="6" stroke="#bba47c"/>
+<rect x="13" y="13" width="214" height="334" rx="4" stroke="#bba47c" opacity=".38"/>
+<use href="#half"/><use href="#half" transform="rotate(180 120 180)"/>
+<ellipse cx="120" cy="180" rx="72" ry="48" stroke="#bba47c" opacity=".46" transform="rotate(-34 120 180)"/>
+<ellipse cx="120" cy="180" rx="72" ry="48" stroke="#bba47c" opacity=".3" transform="rotate(34 120 180)"/>
+<circle cx="120" cy="180" r="51" stroke="#bba47c" stroke-dasharray="1 4"/>
+<circle cx="120" cy="180" r="39" fill="url(#moon)" stroke="#e7d7b5"/>
+<path d="M99 159c11 3 9 13 21 17m23 25c-11-3-9-13-21-17" stroke="#806a45" opacity=".35"/>
+<circle cx="72" cy="180" r="2" fill="#d8bd87"/><circle cx="168" cy="180" r="2" fill="#d8bd87"/>
+</svg>

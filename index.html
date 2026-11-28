@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171b2b">
+  <meta name="description" content="月灯りの書庫。五十四の象徴、百八の相をひらくワンオラクル。">
+  <title>月灯りの書庫 | The Moonlit Library</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="site">
+    <header class="masthead">
+      <a class="wordmark" href="./"><span aria-hidden="true">☾</span> 月灯りの書庫</a>
+      <span class="masthead-caption" lang="en">THE MOONLIT LIBRARY</span>
+    </header>
+
+    <main id="library">
+      <section id="cover" class="cover" aria-labelledby="title">
+        <div class="cover-copy">
+          <p class="eyebrow" lang="en">THE MOONLIT LIBRARY</p>
+          <h1 id="title" tabindex="-1">月灯りの書庫</h1>
+          <div class="title-rule" aria-hidden="true">◇</div>
+          <p class="motto">五十四の象徴、百八の相。<br>光にも影にも、言葉は宿る。</p>
+          <button class="primary" id="open" type="button">書庫を開く <span aria-hidden="true">⟶</span></button>
+          <noscript><p>カードを引くには JavaScript を有効にしてください。</p></noscript>
+        </div>
+        <figure class="cover-art" aria-hidden="true">
+          <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+          <span class="star star-one">✦</span><span class="star star-two">✧</span>
+          <span class="star star-three">✧</span><span class="star star-four">✦</span>
+          <div class="hero-card hero-card-left"></div>
+          <div class="hero-card hero-card-right"></div>
+          <div class="hero-card hero-card-main"></div>
+        </figure>
+      </section>
+
+      <section id="waiting" class="stage waiting" aria-labelledby="waiting-title" hidden>
+        <h2 id="waiting-title" tabindex="-1">カードを整えています</h2>
+        <div class="shuffle-art" aria-hidden="true"><i></i><i></i><i></i></div>
+      </section>
+
+      <section id="selection" class="stage selection" aria-labelledby="selection-title" hidden>
+        <h2 id="selection-title" tabindex="-1">一枚、選んでください</h2>
+        <p id="selection-help">横にめくり、心に留まったカードをひらきます。</p>
+        <div class="deck-controls">
+          <button id="previous" class="arrow" type="button" aria-label="カード列を左へ">←</button>
+          <div id="deck" class="deck" role="group" aria-label="54枚のカード" aria-describedby="selection-help"></div>
+          <button id="next" class="arrow" type="button" aria-label="カード列を右へ">→</button>
+        </div>
+      </section>
+
+      <section id="reveal" class="stage reveal" aria-label="カードの開示" hidden>
+        <div id="flip" class="flip" aria-hidden="true">
+          <div class="flip-side flip-back"></div>
+          <div class="flip-side flip-front"><div id="artwork" class="artwork"></div></div>
+        </div>
+        <div id="result" class="result" hidden>
+          <p class="eyebrow" id="card-meta"></p>
+          <h2 id="card-name" tabindex="-1"></h2>
+          <p id="orientation"></p>
+          <ul id="keywords" class="keywords" aria-label="キーワード"></ul>
+          <blockquote id="poem"></blockquote>
+          <button id="return" class="secondary" type="button">書庫に戻る</button>
+        </div>
+      </section>
+
+      <section id="error" class="stage" aria-labelledby="error-title" hidden>
+        <h2 id="error-title" tabindex="-1">カードを読み込めませんでした</h2>
+        <p>通信状況を確認して、もう一度お試しください。</p>
+        <button class="primary" id="retry" type="button">再試行</button>
+      </section>
+      <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    </main>
+
+    <footer class="colophon">
+      <span>月灯りの書庫</span><span aria-hidden="true">◇</span>
+      <span>正位置と逆位置は、吉凶を示すものではありません。</span>
+    </footer>
+  </div>
+</body>
+</html>
